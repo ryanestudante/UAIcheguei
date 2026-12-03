@@ -659,3 +659,37 @@
         grid-template-columns: minmax(0, 1fr);
     }
 }
+
+
+.cliente-cabecalho .cliente-busca,
+.destaque .busca {
+    box-sizing: border-box;
+    align-items: center;
+}
+
+.cliente-cabecalho .cliente-busca input,
+.destaque .busca input {
+    min-width: 0;
+    background: transparent!important;
+    border: 0!important;
+    border-radius: 0;
+    outline: none!important;
+    box-shadow: none!important;
+}
+
+.cliente-cabecalho .cliente-busca input:focus,
+.destaque .busca input:focus {
+    outline: none!important;
+    box-shadow: none!important;
+}
+
+.cliente-cabecalho .cliente-busca:focus-within,
+.destaque .busca:focus-within {
+    border-color: #c96a32!important;
+    box-shadow: 0 0 0 3px #c96a3233;
+}
+
+.cliente-cabecalho .cliente-busca label,
+.destaque .busca > span {
+    flex-shrink: 0;
+}
