@@ -543,3 +543,93 @@ body:has(.adm-layout) {
         min-height: 44px
     }
 }
+
+
+/* Menu lateral sem rolagem interna */
+html:has(.adm-layout),
+html:has(.adm-layout) body {
+    overflow-x: clip!important;
+}
+
+body:has(.adm-layout) .adm-sidebar {
+    height: auto!important;
+    max-height: none!important;
+    overflow: visible!important;
+}
+
+@media (min-width:851px) {
+    body:has(.adm-layout) .adm-layout {
+        overflow: visible;
+    }
+
+    body:has(.adm-layout) .adm-sidebar {
+        position: sticky!important;
+        top: 0;
+        align-self: start;
+        min-height: 100vh;
+        min-height: 100dvh;
+        padding: clamp(12px,2.2vh,24px) 18px!important;
+        gap: clamp(8px,1.5vh,19px)!important;
+    }
+
+    .adm-sidebar .adm-brand {
+        padding: clamp(7px,1vh,13px) 12px!important;
+    }
+
+    .adm-sidebar .adm-nav {
+        overflow: visible!important;
+        gap: clamp(3px,.5vh,5px)!important;
+    }
+
+    .adm-sidebar .adm-nav a {
+        min-height: 0;
+        padding: clamp(5px,1vh,11px) 12px!important;
+    }
+
+    .adm-sidebar .adm-sidebar-intro {
+        padding-block: 4px;
+    }
+
+    .adm-sidebar .adm-sidebar-rodape {
+        padding: 9px 12px;
+    }
+
+    .adm-sidebar .adm-sair {
+        padding: 9px!important;
+    }
+}
+
+@media (min-width:851px) and (max-height:740px) {
+    .adm-sidebar .adm-brand img {
+        width: 40px!important;
+        height: 40px!important;
+    }
+
+    .adm-sidebar .adm-nav-icone {
+        width: 25px;
+        height: 25px;
+        min-width: 25px;
+        font-size: 15px;
+    }
+}
+
+@media (min-width:851px) and (max-height:650px) {
+    body:has(.adm-layout) .adm-sidebar {
+        position: relative!important;
+        top: auto;
+        align-self: stretch;
+        min-height: 0!important;
+    }
+
+    .adm-sidebar .adm-sidebar-rodape {
+        margin-top: 8px;
+    }
+}
+
+@media (max-width:850px) {
+    body:has(.adm-layout) .adm-sidebar {
+        min-height: 0!important;
+        position: relative!important;
+        top: auto;
+    }
+}
