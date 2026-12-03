@@ -196,3 +196,63 @@
 .recuperar-conta .voltar-login:hover {
     text-decoration: underline;
 }
+
+.acesso-intranets {
+    margin-top: 22px;
+    padding-top: 19px;
+    border-top: 1px solid #f1e4da;
+}
+
+.acesso-intranets h3 {
+    color: #4f3011;
+    font-size: 14px;
+    font-weight: 700;
+    margin-bottom: 5px;
+}
+
+.acesso-intranets p {
+    color: #82634d;
+    font-size: 11px;
+    line-height: 1.6;
+    margin-bottom: 12px;
+}
+
+.botoes-intranets {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 9px;
+}
+
+.botoes-intranets a {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 6px;
+    min-height: 46px;
+    padding: 10px 12px;
+    background: #fff3e8;
+    border: 1px solid #eac6ab;
+    border-radius: 10px;
+    color: #874016;
+    font-size: 12px;
+    font-weight: 600;
+    line-height: 1.4;
+    text-decoration: none;
+    transition: background .2s, border-color .2s;
+}
+
+.botoes-intranets a:hover {
+    background: #f9dfc9;
+    border-color: #c96a32;
+}
+
+.botoes-intranets a:focus-visible {
+    outline: 2px solid #a64e22;
+    outline-offset: 2px;
+}
+
+@media (max-width: 360px) {
+    .botoes-intranets {
+        grid-template-columns: 1fr;
+    }
+}
