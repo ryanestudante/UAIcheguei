@@ -223,3 +223,439 @@
         padding: 7px;
     }
 }
+
+
+@media (max-width: 850px) {
+    html, body {
+        max-width: 100%;
+    }
+
+    .cabecalho .topo, .cliente-cabecalho .cliente-topo {
+        grid-template-columns: minmax(0, 1fr) auto;
+        width: 100%;
+        min-width: 0;
+        gap: 10px 12px;
+    }
+
+    .cabecalho .topo > *, .cliente-cabecalho .cliente-topo > * {
+        min-width: 0;
+    }
+
+    .cabecalho .menu, .cliente-cabecalho .cliente-menu {
+        display: grid!important;
+        grid-template-columns: repeat(auto-fit, minmax(115px, 1fr));
+        width: 100%;
+        gap: 7px!important;
+        overflow: visible!important;
+        padding: 9px 4% 12px!important;
+        box-sizing: border-box;
+    }
+
+    .cabecalho .menu {
+        padding-inline: 0!important;
+    }
+
+    .cabecalho .menu a, .cliente-cabecalho .cliente-menu a {
+        display: flex!important;
+        align-items: center;
+        justify-content: center;
+        min-width: 0;
+        min-height: 44px;
+        padding: 8px!important;
+        text-align: center;
+        white-space: normal;
+        overflow-wrap: anywhere;
+        line-height: 1.3;
+    }
+
+    .cliente-cabecalho .cliente-busca {
+        box-sizing: border-box;
+        min-height: 44px;
+    }
+
+    .cliente-cabecalho .cliente-busca input,
+    .destaque .busca input, .campo input, .uai-campo input,
+    .uai-campo select, .uai-campo textarea,
+    .rp-config input:not([type=checkbox]), .rp-config select {
+        font-size: 16px!important;
+    }
+
+    .cliente-cabecalho .cliente-acoes a,
+    .cabecalho .conta .botao {
+        min-height: 44px;
+        box-sizing: border-box;
+    }
+
+    .explorar-novo, .pagina-categoria, .categorias-pagina,
+    .pagina-conta, .cp-pagina, .uai-app, .rp-container,
+    .vitrine-publica, .categorias {
+        width: 100%;
+        min-width: 0;
+        box-sizing: border-box;
+    }
+
+    .explorar-novo .grade-cards > *,
+    .grade-produtos > *, .vitrine-grade > *, .categorias-grade > *,
+    .grade-categorias > *, .cp-layout > *, .uai-grade > *,
+    .rp-grid > *, .rp-extras > *, .rp-numeros > *,
+    .ent-resumo > *, .ent-duas-colunas > *,
+    .cp-pedidos-resumo > *, .pagina-conta .layout-conta > * {
+        min-width: 0;
+        max-width: 100%;
+        box-sizing: border-box;
+    }
+
+    .vitrine-info h3, .produto-dados h2, .card-corpo h3,
+    .cp-produto-info h3, .cp-pedido-corpo, .rp-card,
+    .ent-indicador, .ent-dados-grid > *, .adm-mini-indicadores > div {
+        overflow-wrap: anywhere;
+    }
+
+    .vitrine-foto img, .produto-categoria > img,
+    .card-produto > img, .foto-produto img, .detalhe-foto img {
+        display: block;
+        width: 100%;
+        max-width: 100%;
+        object-fit: cover;
+    }
+
+    .pagina-detalhes .detalhe-produto {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 18px;
+    }
+
+    .pagina-detalhes .detalhe-foto img {
+        height: auto;
+        aspect-ratio: 4 / 3;
+        max-height: 380px;
+    }
+
+    .pagina-detalhes .detalhe-botoes a {
+        box-sizing: border-box;
+        min-height: 44px;
+        width: 100%;
+    }
+
+    .titulo-secao, .cabeca-secao, .vitrine-cabecalho,
+    .cp-cabecalho, .cp-pedidos-topo, .rp-topo,
+    .ent-secao-topo, .adm-secao-titulo, .uai-linha {
+        flex-wrap: wrap;
+    }
+
+    body:has(.adm-layout) .adm-sidebar {
+        position: relative!important;
+        top: auto!important;
+        height: auto!important;
+        min-height: 0!important;
+        overflow: visible!important;
+        padding: 16px!important;
+        gap: 12px!important;
+    }
+
+    body:has(.adm-layout) .adm-nav {
+        display: grid!important;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 7px!important;
+        overflow: visible!important;
+    }
+
+    body:has(.adm-layout) .adm-nav a {
+        min-width: 0;
+        min-height: 44px;
+        padding: 9px!important;
+        gap: 7px;
+        font-size: 11px!important;
+    }
+
+    .adm-nav-texto {
+        min-width: 0;
+        overflow-wrap: anywhere;
+    }
+
+    body:has(.adm-layout) .adm-box,
+    body:has(.adm-layout) .adm-tabela-rolagem {
+        min-width: 0;
+        max-width: 100%;
+        overflow-x: auto!important;
+        overscroll-behavior-inline: contain;
+    }
+
+    body:has(.adm-layout) .adm-tabela-acoes {
+        min-width: 780px!important;
+    }
+
+    .ent-layout {
+        display: block!important;
+        width: 100%;
+    }
+
+    .ent-sidebar {
+        position: relative!important;
+        top: auto!important;
+        height: auto!important;
+        min-height: 0!important;
+        overflow: visible!important;
+        padding: 16px 5%!important;
+        gap: 12px!important;
+    }
+
+    .ent-nav {
+        display: grid!important;
+        grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+        gap: 7px!important;
+        overflow: visible!important;
+    }
+
+    .ent-nav a, .ent-sidebar-final a {
+        min-width: 0;
+        min-height: 44px;
+        white-space: normal;
+        overflow-wrap: anywhere;
+        box-sizing: border-box;
+        align-items: center;
+    }
+
+    .ent-sidebar-final {
+        display: flex;
+        flex-wrap: wrap;
+        margin-top: 0;
+    }
+
+    .ent-conteudo {
+        width: 100%;
+        box-sizing: border-box;
+        min-width: 0;
+        padding: 24px 5%!important;
+    }
+
+    .ent-duas-colunas, .rp-grid, .rp-extras {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .rp-numeros, .ent-resumo {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .rp-config form {
+        grid-template-columns: minmax(0, 1fr);
+    }
+}
+
+@media (max-width: 620px) {
+    .cabecalho .topo, .cliente-cabecalho .cliente-topo {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .cabecalho .marca, .cliente-cabecalho .cliente-marca,
+    .cabecalho .conta, .cliente-cabecalho .cliente-acoes,
+    .cliente-cabecalho .cliente-busca, .cabecalho .menu {
+        grid-column: 1 / -1;
+    }
+
+    .cabecalho .conta, .cliente-cabecalho .cliente-acoes {
+        grid-row: 2;
+        display: grid!important;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        width: 100%;
+    }
+
+    .cabecalho .conta .botao, .cliente-cabecalho .cliente-acoes a {
+        justify-content: center;
+        text-align: center;
+        white-space: normal;
+    }
+
+    .cliente-cabecalho .cliente-busca, .cabecalho .menu {
+        grid-row: 3;
+    }
+
+    .cabecalho .menu {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .cliente-cabecalho .cliente-menu {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .cliente-cabecalho .rp-cabecalho-nome {
+        grid-column: 1 / -1;
+        grid-row: 2;
+        justify-self: start;
+        max-width: 100%;
+        white-space: normal;
+    }
+
+    .banner-sabor {
+        grid-template-columns: repeat(2, minmax(0, 1fr))!important;
+        gap: 10px!important;
+        margin: 12px 0 26px!important;
+        padding: 24px 14px 30px!important;
+    }
+
+    .banner-centro h1 {
+        font-size: clamp(34px, 10vw, 53px)!important;
+    }
+
+    .banner-foto-esq, .banner-foto-dir {
+        width: min(100%, 145px)!important;
+        border-width: 6px!important;
+        box-sizing: border-box;
+        transform: none!important;
+    }
+
+    .banner-direita {
+        min-width: 0;
+        height: auto!important;
+        min-height: 115px;
+    }
+
+    .banner-desconto {
+        right: 0!important;
+        top: -7px!important;
+        width: 55px!important;
+        height: 55px!important;
+        font-size: 10px!important;
+    }
+
+    .banner-estrela.tres {
+        display: none;
+    }
+
+    .banner-botao {
+        max-width: 100%;
+        box-sizing: border-box;
+    }
+
+    .cp-trilha, .cp-produto, .cp-pedido-meta, .cp-pedido-linha,
+    .acoes-formulario > div, .rp-banner, .rp-lista > div,
+    .ent-aviso, .ent-topo-direita, .uai-acoes {
+        flex-wrap: wrap;
+    }
+
+    .cp-produto-info {
+        flex-basis: 110px;
+    }
+
+    .cp-pedido > img {
+        width: 100%;
+        height: 160px;
+    }
+
+    .cp-pedido {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .cp-pedido-corpo, .cp-painel, .cp-resumo {
+        min-width: 0;
+    }
+
+    .cp-pedidos-resumo {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .cp-pedidos-resumo > div {
+        padding: 10px;
+        overflow-wrap: anywhere;
+    }
+
+    .cp-demo, .cp-status, .rp-status {
+        white-space: normal;
+    }
+
+    .pagina-conta .grade-campos, .uai-opcoes,
+    .rp-config form {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .pagina-conta .acoes-formulario button,
+    .pagina-conta .acoes-formulario .cancelar,
+    .rp-config button, .uai-botao, .cp-botao {
+        min-height: 44px;
+        white-space: normal;
+        box-sizing: border-box;
+    }
+
+    body:has(.adm-layout) .adm-nav {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    body:has(.adm-layout) .adm-nav-icone {
+        width: 26px;
+        height: 26px;
+        min-width: 26px;
+        font-size: 15px;
+    }
+
+    .adm-mini-indicadores {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .rp-banner {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .rp-atalhos a {
+        min-height: 44px;
+        display: inline-flex;
+        align-items: center;
+        box-sizing: border-box;
+    }
+
+    .ent-etapas span {
+        min-width: min(90px, 100%);
+    }
+
+    .rodape-uai .rodape-conteudo {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .rodape-uai .rodape-marca {
+        grid-column: 1 / -1;
+    }
+
+    .rodape-uai .rodape-coluna {
+        min-width: 0;
+        overflow-wrap: anywhere;
+    }
+}
+
+@media (max-width: 420px) {
+    .vitrine-grade, .grade-produtos,
+    .explorar-novo .grade-cards:not([data-carrossel]),
+    .explorar-novo .grade-destaques-fixa,
+    .explorar-novo .grade-restaurantes-fixa {
+        grid-template-columns: minmax(0, 1fr)!important;
+    }
+
+    .vitrine-foto, .produto-categoria > img,
+    .card-produto > img, .foto-produto img {
+        height: 180px;
+    }
+
+    .vitrine-info, .produto-dados {
+        padding: 15px;
+    }
+
+    .vitrine-info h3, .produto-dados h2 {
+        font-size: 16px;
+    }
+
+    .ent-indicador, .rp-numeros > div,
+    body:has(.adm-layout) .adm-layout .uai-estatisticas .uai-card {
+        padding: 12px!important;
+    }
+
+    .ent-indicador-topo {
+        flex-wrap: wrap;
+    }
+
+    .ent-indicador > strong, .rp-numeros strong {
+        font-size: clamp(18px, 5.5vw, 24px)!important;
+    }
+
+    .cp-pedidos-resumo {
+        grid-template-columns: minmax(0, 1fr);
+    }
+}

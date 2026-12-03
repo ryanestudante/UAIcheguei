@@ -256,3 +256,62 @@
         grid-template-columns: 1fr;
     }
 }
+
+
+@media (max-width: 850px) {
+    body:has(> .container > .caixa-branca),
+    body:has(> .container > .form-box) {
+        align-items: flex-start;
+        min-height: 100vh;
+        min-height: 100dvh;
+    }
+
+    body > .container:has(.caixa-branca),
+    body > .container:has(.form-box) {
+        margin: 0 auto;
+        box-sizing: border-box;
+    }
+
+    .caixa-branca, .form-box {
+        min-width: 0;
+    }
+
+    .caixa-branca .marca-formulario,
+    .form-box .marca-formulario {
+        display: block;
+        width: 68px;
+        height: 68px;
+        object-fit: contain;
+        margin: 0 0 16px;
+    }
+
+    .caixa-branca .campo-form, .form-box .campo-form {
+        width: 100%;
+        min-height: 48px;
+        font-size: 16px!important;
+        box-sizing: border-box;
+    }
+
+    .botoes-intranets a, .botao-continuar {
+        min-height: 44px;
+    }
+
+    .caixa-branca h1, .form-box h1,
+    .aviso-local, .codigo-recuperacao {
+        overflow-wrap: anywhere;
+    }
+
+    .caixa-branca .voltar-inicio, .form-box .voltar {
+        margin-bottom: 18px!important;
+    }
+}
+
+@media (max-width: 380px) {
+    .botoes-intranets {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .caixa-branca, .form-box {
+        padding: 26px 17px!important;
+    }
+}
