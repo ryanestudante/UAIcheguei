@@ -25,7 +25,7 @@ a,button,input {
     touch-action: manipulation
 }
 
-a:focus-visible,button:focus-visible,input:focus-visible {
+a:focus-visible,button:focus-visible,input:focus-visible:not(.cliente-busca input):not(.busca input) {
     outline: 3px solid #f27029;
     outline-offset: 3px
 }
@@ -441,6 +441,6 @@ body:not(:has(>.container)) {
     background: linear-gradient(115deg,#F4A261,#D98255)!important
 }
 
-a:focus-visible,button:focus-visible,input:focus-visible {
+a:focus-visible,button:focus-visible,input:focus-visible:not(.cliente-busca input):not(.busca input) {
     outline-color: #C96A32
 }

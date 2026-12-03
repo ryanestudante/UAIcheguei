@@ -665,6 +665,9 @@
 .destaque .busca {
     box-sizing: border-box;
     align-items: center;
+    border-radius: 999px!important;
+    overflow: hidden;
+    -webkit-tap-highlight-color: transparent;
 }
 
 .cliente-cabecalho .cliente-busca input,
@@ -672,21 +675,29 @@
     min-width: 0;
     background: transparent!important;
     border: 0!important;
-    border-radius: 0;
+    border-radius: 999px!important;
     outline: none!important;
     box-shadow: none!important;
+    appearance: none;
+    -webkit-appearance: none;
+    -webkit-tap-highlight-color: transparent;
 }
 
-.cliente-cabecalho .cliente-busca input:focus,
-.destaque .busca input:focus {
+.cliente-cabecalho .cliente-busca input:is(:focus,:focus-visible,:active),
+.destaque .busca input:is(:focus,:focus-visible,:active) {
     outline: none!important;
+    outline-offset: 0!important;
     box-shadow: none!important;
+    border: 0!important;
+    border-radius: 999px!important;
 }
 
 .cliente-cabecalho .cliente-busca:focus-within,
 .destaque .busca:focus-within {
     border-color: #c96a32!important;
-    box-shadow: 0 0 0 3px #c96a3233;
+    border-radius: 999px!important;
+    outline: none!important;
+    box-shadow: 0 0 0 2px #c96a3255!important;
 }
 
 .cliente-cabecalho .cliente-busca label,

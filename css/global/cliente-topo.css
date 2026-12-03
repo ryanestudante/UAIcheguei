@@ -146,3 +146,21 @@
         font-size: 11px;
     }
 }
+
+.cliente-busca {
+    border-radius: 999px!important;
+    overflow: hidden;
+}
+
+.cliente-busca input:is(:focus,:focus-visible,:active) {
+    border: 0!important;
+    outline: none!important;
+    box-shadow: none!important;
+    border-radius: 999px!important;
+    -webkit-tap-highlight-color: transparent;
+}
+
+.cliente-busca:focus-within {
+    border-radius: 999px!important;
+    box-shadow: 0 0 0 2px #c96a3255;
+}
