@@ -1,0 +1,32 @@
+.uai-voltar-login {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    align-self: flex-start;
+    min-height: 40px;
+    box-sizing: border-box;
+    max-width: 100%;
+    padding: 8px 14px;
+    margin: 0 0 16px;
+    border: 1px solid #d8a482;
+    border-radius: 10px;
+    background: #fff3e8;
+    color: #874016 !important;
+    text-decoration: none;
+    font: 600 12px/1.4 Poppins, Arial, sans-serif;
+}
+.uai-voltar-login:hover {
+    background: #f6dfcb;
+}
+.uai-voltar-login:focus-visible {
+    outline: 2px solid #a64e22;
+    outline-offset: 2px;
+}
+.uai-voltar-login.inicio-publico {
+    margin: 12px 5%;
+}
+@media (max-width: 620px) {
+    .uai-voltar-login {
+        min-height: 44px;
+    }
+}
