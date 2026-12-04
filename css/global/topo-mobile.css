@@ -751,3 +751,27 @@
     .pagina-detalhes .detalhe-produto { padding: 14px; }
     .pagina-detalhes .detalhe-info { min-width: 0; overflow-wrap: anywhere; }
 }
+
+.cliente-cabecalho .catalogo-link {
+    display: flex;
+    min-height: 44px;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    color: #874016!important;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 600;
+    padding: 10px 16px;
+}
+.cliente-cabecalho .catalogo-link:hover {
+    border-color: #c96a32!important;
+}
+.cliente-cabecalho .catalogo-link:focus-visible {
+    outline: 2px solid #c96a32;
+    outline-offset: 2px;
+}
+.cliente-cabecalho .catalogo-link span:first-child {
+    font-size: 23px;
+    line-height: 1;
+}
