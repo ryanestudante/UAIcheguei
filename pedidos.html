@@ -12,16 +12,17 @@
         <link rel="stylesheet" href="css/global/header-cores.css">
         <link rel="stylesheet" href="css/paginas/carrinho-pedidos.css">
         <link rel="stylesheet" href="css/global/arte-mineira.css">
-        <link rel="stylesheet" href="css/global/topo-mobile.css?v=2">
+        <link rel="stylesheet" href="css/global/topo-mobile.css?v=4">
         <link rel="stylesheet" href="css/global/voltar-login.css?v=1">
     </head>
     <body>
         <header class="cliente-cabecalho">
             <div class="cliente-topo">
                 <a class="cliente-marca" href="cliente.html"><img src="img/logo.png" alt="Logo UAIcheguei"><span>UAIcheguei</span> </a>
-                <form class="cliente-busca" action="cliente.html" method="get">
-                    <label for="busca-cliente">⌕</label>
-                    <input id="busca-cliente" type="search" name="busca" placeholder="O que você quer comer hoje?">
+                <form class="cliente-busca" action="busca.html" method="get" role="search">
+                    <label for="busca-cliente" aria-label="Pesquisa">⌕</label>
+                    <input id="busca-cliente" type="search" name="busca" placeholder="O que você quer comer hoje?" aria-label="Pesquisar comidas" required>
+                    <button class="buscar-botao" type="submit">Buscar</button>
                 </form>
                 <nav class="cliente-acoes" aria-label="Área do cliente">
                     <a href="carrinho.html">Carrinho</a>
@@ -65,8 +66,7 @@
             </div>
             <div class="cp-lista">
                 <article class="cp-pedido">
-                    <img src="https://images.unsplash.com/photo-1547592180-85f173990554?w=420&auto=format&fit=crop&q=85"
-                        alt="Imagem ilustrativa do pedido" loading="lazy">
+                    <img src="img/feijao-tropeiro.jpg" alt="Feijão-tropeiro" loading="lazy">
                     <div class="cp-pedido-corpo">
                         <div class="cp-pedido-linha">
                             <span class="cp-numero">PEDIDO #1048</span><span class="cp-status preparo">Em preparo</span>
@@ -82,8 +82,7 @@
                     </div>
                 </article>
                 <article class="cp-pedido">
-                    <img src="https://images.unsplash.com/photo-1574071318508-1cdbab80d002?w=420&auto=format&fit=crop&q=85"
-                        alt="Imagem ilustrativa do pedido" loading="lazy">
+                    <img src="img/pizza-marguerita.jpg" alt="Pizza marguerita" loading="lazy">
                     <div class="cp-pedido-corpo">
                         <div class="cp-pedido-linha">
                             <span class="cp-numero">PEDIDO #1043</span><span class="cp-status entregue">Entregue</span>
@@ -96,8 +95,7 @@
                     </div>
                 </article>
                 <article class="cp-pedido">
-                    <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=420&auto=format&fit=crop&q=85"
-                        alt="Imagem ilustrativa do pedido" loading="lazy">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Bolo_de_chocolate.jpg/960px-Bolo_de_chocolate.jpg" alt="Bolo de chocolate" loading="lazy" title="Foto: Raphasolha — Wikimedia Commons">
                     <div class="cp-pedido-corpo">
                         <div class="cp-pedido-linha">
                             <span class="cp-numero">PEDIDO #1037</span><span class="cp-status entregue">Entregue</span>

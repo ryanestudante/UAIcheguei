@@ -13,16 +13,17 @@
         <link rel="stylesheet" href="css/global/carrossel.css">
         <link rel="stylesheet" href="css/global/tema-escuro.css">
         <link rel="stylesheet" href="css/global/logo-global.css">
-        <link rel="stylesheet" href="css/global/topo-mobile.css?v=2">
+        <link rel="stylesheet" href="css/global/topo-mobile.css?v=4">
         <link rel="stylesheet" href="css/global/voltar-login.css?v=1">
     </head>
     <body>
         <header class="cliente-cabecalho">
             <div class="cliente-topo">
                 <a class="cliente-marca" href="cliente.html"><img src="img/logo.png" alt="Logo UAIcheguei"><span>UAIcheguei</span> </a>
-                <form class="cliente-busca" action="cliente.html" method="get">
-                    <label for="busca-cliente">⌕</label>
-                    <input id="busca-cliente" type="search" name="busca" placeholder="O que você quer comer hoje?">
+                <form class="cliente-busca" action="busca.html" method="get" role="search">
+                    <label for="busca-cliente" aria-label="Pesquisa">⌕</label>
+                    <input id="busca-cliente" type="search" name="busca" placeholder="O que você quer comer hoje?" aria-label="Pesquisar comidas" required>
+                    <button class="buscar-botao" type="submit">Buscar</button>
                 </form>
                 <nav class="cliente-acoes" aria-label="Área do cliente">
                     <a href="carrinho.html">Carrinho</a>
@@ -87,36 +88,33 @@
                     </div>
                     <a class="link-secao" href="ofertas.html">Ver ofertas →</a>
                 </div>
-                <div class="controles-carrossel">
-                    <button type="button" data-anterior aria-label="Anterior">‹</button>
-                    <button type="button" data-proximo aria-label="Próximo">›</button>
-                </div>
-                <div class="grade-cards" data-carrossel>
+                
+                <div class="grade-cards grade-destaques-fixa">
                     <article class="card-produto">
-                        <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=800&auto=format&fit=crop&q=85" alt="Hambúrguer">
+                        <img src="img/hamburguer.jpg" alt="Hambúrguer artesanal" loading="lazy">
                         <div class="card-corpo">
                             <span class="mini-label">LANCHES</span>
-                            <h3>Hambúrguer especial</h3>
+                            <h3>Hambúrguer artesanal</h3>
                             <p>Uma opção caprichada para matar a fome.</p>
-                            <a href="ofertas.html">Conhecer ofertas →</a>
+                            <a href="hamburguer.html">Ver detalhes →</a>
                         </div>
                     </article>
                     <article class="card-produto">
-                        <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=800&auto=format&fit=crop&q=85" alt="Pizza">
+                        <img src="img/pizza-marguerita.jpg" alt="Pizza marguerita" loading="lazy">
                         <div class="card-corpo">
                             <span class="mini-label">PIZZAS</span>
-                            <h3>Pizza da casa</h3>
+                            <h3>Pizza marguerita</h3>
                             <p>O sabor perfeito para compartilhar.</p>
-                            <a href="ofertas.html">Conhecer ofertas →</a>
+                            <a href="marguerita.html">Ver detalhes →</a>
                         </div>
                     </article>
                     <article class="card-produto">
-                        <img src="https://images.unsplash.com/photo-1473093295043-cdd812d0e601?w=800&auto=format&fit=crop&q=85" alt="Macarrão">
+                        <img src="img/macarrao.jpg" alt="Massa especial" loading="lazy">
                         <div class="card-corpo">
                             <span class="mini-label">MASSAS</span>
                             <h3>Massa especial</h3>
                             <p>Uma refeição para qualquer ocasião.</p>
-                            <a href="restaurantes.html">Ver restaurantes →</a>
+                            <a href="massa-especial.html">Ver detalhes →</a>
                         </div>
                     </article>
                 </div>

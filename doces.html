@@ -10,16 +10,17 @@
         <link rel="stylesheet" href="css/paginas/categoria-produtos.css">
         <link rel="stylesheet" href="css/global/logo-global.css">
         <link rel="stylesheet" href="css/global/arte-mineira.css">
-        <link rel="stylesheet" href="css/global/topo-mobile.css?v=2">
+        <link rel="stylesheet" href="css/global/topo-mobile.css?v=4">
         <link rel="stylesheet" href="css/global/voltar-login.css?v=1">
     </head>
     <body>
         <header class="cliente-cabecalho">
             <div class="cliente-topo">
                 <a class="cliente-marca" href="cliente.html"><img src="img/logo.png" alt="Logo UAIcheguei"><span>UAIcheguei</span> </a>
-                <form class="cliente-busca" action="cliente.html" method="get">
-                    <label for="busca-cliente">⌕</label>
-                    <input id="busca-cliente" type="search" name="busca" placeholder="O que você quer comer hoje?">
+                <form class="cliente-busca" action="busca.html" method="get" role="search">
+                    <label for="busca-cliente" aria-label="Pesquisa">⌕</label>
+                    <input id="busca-cliente" type="search" name="busca" placeholder="O que você quer comer hoje?" aria-label="Pesquisar comidas" required>
+                    <button class="buscar-botao" type="submit">Buscar</button>
                 </form>
                 <nav class="cliente-acoes" aria-label="Área do cliente">
                     <a href="carrinho.html">Carrinho</a>
@@ -56,6 +57,42 @@
                 <a href="porcoes.html"> Porções</a>
             </nav>
             <div class="grade-produtos">
+                <a class="produto-categoria" href="bolo-chocolate.html">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Bolo_de_chocolate.jpg/960px-Bolo_de_chocolate.jpg" alt="Bolo de chocolate" loading="lazy" title="Foto: Raphasolha — Wikimedia Commons">
+                    <div class="produto-dados">
+                        <span class="mini-label">SOBREMESAS</span>
+                        <h2>Bolo de chocolate</h2>
+                        <p>Sobremesa para adoçar o dia</p>
+                        <strong>R$ 14,90</strong><span class="produto-acao">Ver detalhes →</span>
+                    </div>
+                </a>
+                <a class="produto-categoria" href="panqueca-doce.html">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/Pancake_with_chocolate_topping.jpg/960px-Pancake_with_chocolate_topping.jpg" alt="Panqueca doce" loading="lazy" title="Foto: digipam — Wikimedia Commons">
+                    <div class="produto-dados">
+                        <span class="mini-label">SOBREMESAS</span>
+                        <h2>Panqueca doce</h2>
+                        <p>Panquecas macias e saborosas</p>
+                        <strong>R$ 21,90</strong><span class="produto-acao">Ver detalhes →</span>
+                    </div>
+                </a>
+                <a class="produto-categoria" href="brownie.html">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Brownie_(1).jpg/960px-Brownie_(1).jpg" alt="Brownie de chocolate" loading="lazy" title="Foto: Renee Comet / National Cancer Institute — Wikimedia Commons">
+                    <div class="produto-dados">
+                        <span class="mini-label">SOBREMESAS</span>
+                        <h2>Brownie de chocolate</h2>
+                        <p>Doce com muito chocolate</p>
+                        <strong>R$ 16,90</strong><span class="produto-acao">Ver detalhes →</span>
+                    </div>
+                </a>
+                <a class="produto-categoria" href="bolo-fuba.html">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Bolo_de_fub%C3%A1.jpg/960px-Bolo_de_fub%C3%A1.jpg" alt="Bolo de fubá" loading="lazy" title="Foto: Melsj — Wikimedia Commons">
+                    <div class="produto-dados">
+                        <span class="mini-label">CARDÁPIO</span>
+                        <h2>Bolo de fubá</h2>
+                        <p>Uma opção para experimentar no UAIcheguei.</p>
+                        <strong>R$ 11,90</strong><span class="produto-acao">Ver detalhes →</span>
+                    </div>
+                </a>
             </div>
             <p class="aviso">Preços e imagens de referência. Os pedidos ainda não são processados automaticamente nesta página.</p>
         </main>
